@@ -105,4 +105,79 @@ void print_float_array( const float * B, unsigned int Size )
     for( j = 0; j < Size; j++ )
       printf("%7.2f", B[j] );
 }
+//--------------------------------------------------------------------------------------------------------
 
+unsigned int sum (const unsigned int * A, unsigned int Size )
+{
+    unsigned int j, S;
+
+    S = 0;      // змінна, яка використовується для обрахунку значення
+                // суми елементів масиву
+
+    for( j = 0; j < Size; j++ )
+      S += A[j];
+
+    return S;
+}
+
+//--------------------------------------------------------------------------------------------------------
+
+double product(const float * B, unsigned int Size )
+{
+    unsigned int j;
+    double M;
+
+    M = 1.0; //змінна, яка використовується для обрахунку значення
+             // добутку елементів масиву
+
+    for( j = 0; j < Size; j++ )
+     M *= B[j];
+
+    return M;
+}
+
+//--------------------------------------------------------------------------------------------------------
+
+double mean_value( const unsigned int * A, unsigned int Size )
+{
+    unsigned int j;
+    double S;
+
+    S = 0.0;
+
+    for( j = 0; j < Size; j++ )
+        S += A[j];
+
+    return S / Size;
+}
+
+//--------------------------------------------------------------------------------------------------------
+
+unsigned int find_min( const unsigned int * A, unsigned int Size )
+{
+    unsigned int j, min;
+
+    min = A[0];
+
+    for( j = 1; j < Size; j++ )
+        if( A[j] < min )
+            min = A[j];
+
+    return min;
+}
+
+//--------------------------------------------------------------------------------------------------------
+
+float find_max( const float * B, unsigned int Size )
+{
+    unsigned int j;
+    float max;
+
+    max = B[0];
+
+    for( j = 1; j < Size; j++ )
+        if( B[j] > max )
+            max = B[j];
+
+    return max;
+}
