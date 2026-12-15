@@ -60,3 +60,49 @@ int main()
 
     return 0;
 }
+//---------------------------------------- Опис Функцій ----------------------------------------
+
+void fill_int_array( unsigned int * A, unsigned int Size )
+{
+    unsigned int j;
+
+    for( j = 0; j <= Size-1; j++ ){
+        A[j] = Size - (j + 1);
+    }
+}
+
+//--------------------------------------------------------------------------------------------------------
+
+void fill_float_array( float * B, unsigned int Size )
+{
+    unsigned int j;
+
+    for( j = 0; j <= Size-1; j++ ){
+        B[j] = 5.0 * j + 5.0;
+    }
+}
+
+//--------------------------------------------------------------------------------------------------------
+
+void print_int_array( const unsigned int * A, unsigned int Size )
+{
+    unsigned int j;
+
+    printf("\n\nArray of UNSIGNED INT values:\n");
+
+    for( j = 0; j < Size; j++ )
+        printf("%5d", A[j] );
+}
+
+//--------------------------------------------------------------------------------------------------------
+
+void print_float_array( const float * B, unsigned int Size )
+{
+    unsigned int j;
+
+    printf("\n\nArray of FLOAT values:\n");
+
+    for( j = 0; j < Size; j++ )
+      printf("%7.2f", B[j] );
+}
+
