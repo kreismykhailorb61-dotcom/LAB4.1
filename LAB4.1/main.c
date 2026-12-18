@@ -1,8 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-//---------------------------------- Прототипи ----------------------------------
-
 void fill_int_array(unsigned int * uiptr, unsigned int size_of_array);
 void fill_float_array(float * fptr, unsigned int size_of_array);
 
@@ -81,9 +79,6 @@ void fill_int_array(unsigned int * A, unsigned int Size)
     for (j = 0; j < Size; j++)
         A[j] = Size - (j + 1);
 }
-
-//--------------------------------------------------------------------------------
-
 // Завдання 5: B[j] = 5.0 * j + 5.0
 void fill_float_array(float * B, unsigned int Size)
 {
@@ -92,9 +87,6 @@ void fill_float_array(float * B, unsigned int Size)
     for (j = 0; j < Size; j++)
         B[j] = 5.0 * j + 5.0;
 }
-
-//--------------------------------------------------------------------------------
-
 void print_int_array(const unsigned int * A, unsigned int Size)
 {
     unsigned int j;
@@ -104,9 +96,6 @@ void print_int_array(const unsigned int * A, unsigned int Size)
     for (j = 0; j < Size; j++)
         printf("%5u", A[j]);
 }
-
-//--------------------------------------------------------------------------------
-
 void print_float_array(const float * B, unsigned int Size)
 {
     unsigned int j;
@@ -116,9 +105,6 @@ void print_float_array(const float * B, unsigned int Size)
     for (j = 0; j < Size; j++)
         printf("%7.2f", B[j]);
 }
-
-//--------------------------------------------------------------------------------
-
 unsigned int sum(const unsigned int * A, unsigned int Size)
 {
     unsigned int j, S = 0;
@@ -128,9 +114,6 @@ unsigned int sum(const unsigned int * A, unsigned int Size)
 
     return S;
 }
-
-//--------------------------------------------------------------------------------
-
 double product(const float * B, unsigned int Size)
 {
     unsigned int j;
@@ -141,9 +124,6 @@ double product(const float * B, unsigned int Size)
 
     return M;
 }
-
-//--------------------------------------------------------------------------------
-
 // Завдання 2: середнє значення елементів масиву A
 double mean_value(const unsigned int * A, unsigned int Size)
 {
@@ -170,9 +150,6 @@ unsigned int find_min(const unsigned int * A, unsigned int Size)
 
     return min;
 }
-
-//--------------------------------------------------------------------------------
-
 // Завдання 4: максимальне значення в масиві B
 float find_max(const float * B, unsigned int Size)
 {
